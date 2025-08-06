@@ -1,0 +1,60 @@
+name: bmi_calculator
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.6.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Ubuntu
+      fonts:
+        - asset: assets/fonts/Ubuntu-Bold.ttf
+          style: normal
+          weight: 700
+          
+        - asset: assets/fonts/Ubuntu-BoldItalic.ttf
+          style: italic
+          weight: 700
+          
+        - asset: assets/fonts/Ubuntu-Italic.ttf
+          style: italic
+          weight: 400
+          
+        - asset: assets/fonts/Ubuntu-Light.ttf
+          style: normal
+          weight: 300
+          
+        - asset: assets/fonts/Ubuntu-LightItalic.ttf
+          style: italic
+          weight: 300
+          
+        - asset: assets/fonts/Ubuntu-Medium.ttf
+          style: normal
+          weight: 500
+          
+        - asset: assets/fonts/Ubuntu-MediumItalic.ttf
+          style: italic
+          weight: 500
+          
+        - asset: assets/fonts/Ubuntu-Regular.ttf
+          style: normal
+          weight: 400
+          
