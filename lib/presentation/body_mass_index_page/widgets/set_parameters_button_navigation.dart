@@ -1,4 +1,4 @@
-import 'package:bmi_calculator/presentation/screens/parameters_screen.dart';
+import 'package:bmi_calculator/presentation/body_mass_index_page/parameters_page.dart';
 import 'package:flutter/material.dart';
 
 class SetParametersButtonNavigation extends StatelessWidget {
@@ -9,9 +9,9 @@ class SetParametersButtonNavigation extends StatelessWidget {
     return FilledButton(
       style: FilledButton.styleFrom(shape: RoundedRectangleBorder()),
       onPressed: () => {
-        Navigator.push(
+        Navigator.pop(
           context,
-          MaterialPageRoute(builder: (context) => ParametersScreen()),
+          MaterialPageRoute(builder: (context) => ParametersPage()),
         ),
       },
       child: Padding(
